@@ -6,8 +6,8 @@
 - Branch: `pass/20261227-establish-product`
 - Next gate: `GATES/01-establish-product.md`
 - Last completed gate: `GATES/01-establish-product.md`
-- Commit: `pending`
-- Pull request: `pending`
+- Commit: `648ebf9`
+- Pull request: `https://github.com/eddoffelsmom-tech/Merger_Drop-N/pull/2`
 - Files changed: `CHECKPOINTS/CURRENT.md`
 - Allowed file list:
   - `CHECKPOINTS/CURRENT.md`
